@@ -87,3 +87,7 @@ If you have a bigger change in mind, open an issue first so we can talk it over.
 ## Thanks
 
 The idea came from [ScrollHero](https://chromewebstore.google.com/detail/scrollhero/opfldlakdchejpgfnnobnfpakecpiken), which halves the Page Up and Page Down distance. Page Scroll Tuner is a rewrite that adds settings and works out which part of the page to scroll.
+
+## License
+
+[MIT](LICENSE)
