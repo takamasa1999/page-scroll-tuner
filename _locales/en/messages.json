@@ -1,0 +1,38 @@
+{
+  "extName": {
+    "message": "Page Scroll Tuner",
+    "description": "Extension name. Keep it the same in every language."
+  },
+  "extDescription": {
+    "message": "Choose how far Page Up / Page Down scroll on every site: a set share of the view, with or without the smooth animation.",
+    "description": "Store summary and extensions page text. At most 132 characters."
+  },
+  "actionTitle": {
+    "message": "Page Scroll Tuner settings",
+    "description": "Tooltip of the toolbar button."
+  },
+  "popupSubtitle": {
+    "message": "Page Up / Page Down, the way you like",
+    "description": "Line under the name in the popup."
+  },
+  "labelEnabled": {
+    "message": "Enabled",
+    "description": "Switch that turns the extension on or off."
+  },
+  "labelDistance": {
+    "message": "Scroll distance (share of the view)",
+    "description": "Slider label."
+  },
+  "noteDistance": {
+    "message": "100% is one full page.",
+    "description": "Hint under the slider."
+  },
+  "labelSmooth": {
+    "message": "Smooth animation",
+    "description": "Switch for the smooth-scroll animation."
+  },
+  "footerNote": {
+    "message": "Changes apply to open tabs right away. Takes priority over a site's own Page Up / Page Down. Not available on chrome:// pages or the Chrome Web Store.",
+    "description": "Small print at the bottom of the popup."
+  }
+}

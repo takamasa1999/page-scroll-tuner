@@ -1,0 +1,29 @@
+{
+  "extName": {
+    "message": "Page Scroll Tuner"
+  },
+  "extDescription": {
+    "message": "Page Up / Page Down で動く幅を、どのサイトでも「見えている高さの何％」かに固定します。スムーズスクロールのオン・オフも選べます。"
+  },
+  "actionTitle": {
+    "message": "Page Scroll Tuner の設定"
+  },
+  "popupSubtitle": {
+    "message": "Page Up / Down を好みの幅・動きに"
+  },
+  "labelEnabled": {
+    "message": "拡張を有効にする"
+  },
+  "labelDistance": {
+    "message": "スクロール幅（画面の高さ比）"
+  },
+  "noteDistance": {
+    "message": "100% で通常の1ページ分です。"
+  },
+  "labelSmooth": {
+    "message": "アニメーション（スムーズ）"
+  },
+  "footerNote": {
+    "message": "設定は開いているタブにすぐ反映されます。サイト独自の Page Up / Page Down より優先します。chrome:// の画面と Chrome ウェブストアでは働きません。"
+  }
+}

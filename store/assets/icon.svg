@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Page Scroll Tuner icon artwork (96x96). The 128px store icon adds 16px transparent padding per side. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c7dff"/>
+      <stop offset="1" stop-color="#2443c9"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="96" height="96" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="28,32 48,16 68,32" stroke-width="10"/>
+    <polyline points="28,64 48,80 68,64" stroke-width="10"/>
+    <line x1="22" y1="48" x2="74" y2="48" stroke-width="6" stroke-opacity="0.55"/>
+  </g>
+  <circle cx="40" cy="48" r="9" fill="#fff"/>
+</svg>

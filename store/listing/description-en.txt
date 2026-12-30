@@ -1,0 +1,23 @@
+Page Down jumps almost a full screen, and you lose the line you were reading.
+With Page Scroll Tuner, you choose how far each press moves. The default is half a screen, so the lower half of what you see stays in view.
+
+What you can do
+• Pick a distance from 10% to 150% of the visible height.
+• Turn the scroll animation on or off. The default is off.
+• Use the same distance on sites with their own Page Down, such as Google Docs.
+• Scroll the part you are reading: a side panel, a text box or an embedded page.
+• Switch it off any time to get the usual Page Up and Page Down back.
+
+Good to know
+• After you install it, reload the tabs you already have open.
+• It can't run on chrome:// pages, in the Chrome Web Store or in Chrome's PDF viewer.
+• To use it on local files, turn on "Allow access to file URLs" on the extension's details page.
+
+Privacy
+It collects nothing and sends nothing. All it saves is your settings.
+
+Are you a developer?
+Send me a pull request any time! Small fixes are welcome too.
+https://github.com/takamasa1999/page-scroll-tuner
+
+Questions and ideas: taka@repainter.net
